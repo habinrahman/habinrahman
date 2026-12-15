@@ -1,6 +1,4 @@
-# Habin Rahman
-
-**Backend & AI Systems Engineer**
+<img src="./profile/banner.svg" alt="Habin Rahman. Reliability is a feature." width="100%"/>
 
 I build production backend platforms — enrollment, outreach, verification — and I am applying that same reliability discipline to agentic systems, where a model plans, calls tools, and carries state across steps.
 
@@ -10,27 +8,19 @@ I build production backend platforms — enrollment, outreach, verification — 
 
 **Open source** — [AI CSV Importer](https://github.com/habinrahman/AI-CSV-IMPORTER) · [RLS Inspector](https://github.com/habinrahman/rls-inspector)
 
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/habinrahman/habinrahman/output/github-contribution-grid-snake.svg" alt="Contribution graph for the past year, drawn as a snake" width="100%"/>
-
-![GitHub Contributions](./profile/github-stats.svg)
-
-</div>
-
 ## In production
 
 ### [MicroDegree Hub](https://central.microdegree.work/)
 
-Student operations and cohort orchestration, running live cohorts. Enrollment state machines, Zoom sessions, role-based access, audit log. The code is private.
+Central is the system a live MicroDegree cohort runs on after payment: a student portal, an operations console, and support, in one place. It follows a student from enrollment through sessions, transfers, workshops, resources, and feedback, with the staff assignment and the audit trail kept beside that work.
 
 ### [Placement outreach](https://outreach.microdegree.work/)
 
-Campaign sequencing for high-volume follow-up. Reply classification, auto-suppression, operator controls. The code is private.
+Follow-up campaigns for placements that stop on their own once a student replies.
 
 ### [Certificate verification](https://certificate.microdegree.in/)
 
-Issuance and QR verification for full cohorts. The code is private.
+Issues a cohort's certificates and lets anyone check one from its QR code.
 
 ## Open source
 
@@ -156,3 +146,13 @@ Resume parsing and retrieval-augmented career guidance. FastAPI and Next.js.
 Inference observability. A provider gateway, streaming ingestion, operational dashboards.
 
 Open to roles at the intersection of backend engineering and agentic AI.
+
+## Contribution activity
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/habinrahman/habinrahman/output/github-contribution-grid-snake.svg" alt="Contribution graph for the past year, drawn as a snake" width="100%"/>
+
+![GitHub Contributions](./profile/github-stats.svg)
+
+</div>
