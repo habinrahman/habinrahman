@@ -19,9 +19,8 @@ query ($login: String!) {
     name
     contributionsCollection {
       contributionCalendar { totalContributions }
-      totalPullRequestContributions
     }
-    repositories(first: 1, ownerAffiliations: OWNER) {
+    repositories(first: 1, privacy: PUBLIC, ownerAffiliations: OWNER) {
       totalCount
     }
   }
@@ -63,7 +62,6 @@ function buildSvg(user) {
 
   const rows = [
     ["Total Contributions (last year)", totalContributions],
-    ["Pull Requests", cc.totalPullRequestContributions],
     ["Public Repositories", user.repositories.totalCount],
   ];
 
