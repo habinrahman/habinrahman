@@ -1,0 +1,15 @@
+<svg
+  width="800"
+  height="160"
+  viewBox="0 0 800 160"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+  role="img"
+  aria-labelledby="titleId descId"
+>
+  <title id="titleId">Habin Rahman</title>
+  <desc id="descId">Reliability is a feature.</desc>
+  <text x="0" y="64" fill="#0d1117" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="52" font-weight="500" letter-spacing="-1.2">Habin Rahman</text>
+  <text x="0" y="112" fill="#166534" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="400">Reliability is a feature.</text>
+  <line x1="0" y1="148" x2="800" y2="148" stroke="#d0d7de"/>
+</svg>
