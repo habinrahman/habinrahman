@@ -4,10 +4,6 @@ I build production backend platforms — enrollment, outreach, verification — 
 
 [Portfolio](https://habin-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/habinrahman/) · [Email](mailto:habin936@gmail.com)
 
-**Live** — [MicroDegree Hub](https://central.microdegree.work/) · [Placement outreach](https://outreach.microdegree.work/) · [Certificate verification](https://certificate.microdegree.in/)
-
-**Open source** — [AI CSV Importer](https://github.com/habinrahman/AI-CSV-IMPORTER) · [RLS Inspector](https://github.com/habinrahman/rls-inspector)
-
 ## In production
 
 ### [MicroDegree Hub](https://central.microdegree.work/)
