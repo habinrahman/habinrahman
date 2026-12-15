@@ -6,39 +6,22 @@ I build production backend platforms — enrollment, outreach, verification — 
 
 [Portfolio](https://habin-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/habinrahman/) · [Email](mailto:habin936@gmail.com)
 
+<img src="./profile/focus-strip.svg" alt="In production: Hub, outreach, and certificates. Open source: CSV importer and RLS Inspector. In progress: LangGraph, MCP, and evaluation." width="100%"/>
+
 ## In production
 
-### MicroDegree Hub
-
-Student operations and cohort orchestration, running live cohorts. Enrollment state machines, Zoom sessions, role-based access, audit log.
-
-[central.microdegree.work](https://central.microdegree.work/) · Code is private
-
-### Placement outreach
-
-Campaign sequencing for high-volume follow-up. Reply classification, auto-suppression, operator controls.
-
-[outreach.microdegree.work](https://outreach.microdegree.work/) · Code is private
-
-### Certificate verification
-
-Issuance and QR verification for full cohorts.
-
-[certificate.microdegree.in](https://certificate.microdegree.in/) · Code is private
+| System | What it does | Link |
+|---|---|---|
+| **MicroDegree Hub** | Student operations and cohort orchestration, running live cohorts. Enrollment state machines, Zoom sessions, role-based access, audit log. | [Live](https://central.microdegree.work/) · Private code |
+| **Placement outreach** | Campaign sequencing for high-volume follow-up. Reply classification, auto-suppression, operator controls. | [Live](https://outreach.microdegree.work/) · Private code |
+| **Certificate verification** | Issuance and QR verification for full cohorts. | [Live](https://certificate.microdegree.in/) · Private code |
 
 ## Open source
 
-### AI CSV Importer
-
-Maps any lead export into a fixed CRM schema. 186 tests. Golden-set eval harness. Semantic mapping: values win over headers.
-
-[habinrahman/AI-CSV-IMPORTER](https://github.com/habinrahman/AI-CSV-IMPORTER)
-
-### RLS Inspector
-
-Visual debugger for Supabase row-level security. Six rules, copy-paste SQL fixes, credentials never leave the browser.
-
-[habinrahman/rls-inspector](https://github.com/habinrahman/rls-inspector)
+| Project | What it does | Link |
+|---|---|---|
+| **AI CSV Importer** | Maps any lead export into a fixed CRM schema. 186 tests. Golden-set eval harness. Semantic mapping: values win over headers. | [Repository](https://github.com/habinrahman/AI-CSV-IMPORTER) |
+| **RLS Inspector** | Visual debugger for Supabase row-level security. Six rules, copy-paste SQL fixes, credentials never leave the browser. | [Repository](https://github.com/habinrahman/rls-inspector) |
 
 ## Philosophy
 
@@ -131,29 +114,12 @@ flowchart LR
 
 ## More public work
 
-### Foundry
-
-Hiring intelligence. Resume analysis, candidate evaluation, adaptive interviews.
-
-[habinrahman/Foundry](https://github.com/habinrahman/Foundry)
-
-### AI Job Application Tracker
-
-Gmail sync into structured application intelligence. Elixir, Phoenix, PostgreSQL.
-
-[habinrahman/AI-Job-Application-Tracker](https://github.com/habinrahman/AI-Job-Application-Tracker)
-
-### MyCareer AI
-
-Resume parsing and retrieval-augmented career guidance. FastAPI and Next.js.
-
-[habinrahman/MyCareer-AI](https://github.com/habinrahman/MyCareer-AI)
-
-### Ollive Inference Platform
-
-Inference observability. Provider gateway, streaming ingestion, operational dashboards.
-
-[habinrahman/Ollive-Inference-Platform](https://github.com/habinrahman/Ollive-Inference-Platform)
+| Project | What it does | Link |
+|---|---|---|
+| **Foundry** | Hiring intelligence. Resume analysis, candidate evaluation, adaptive interviews. | [Repository](https://github.com/habinrahman/Foundry) |
+| **AI Job Application Tracker** | Gmail sync into structured application intelligence. Elixir, Phoenix, PostgreSQL. | [Repository](https://github.com/habinrahman/AI-Job-Application-Tracker) |
+| **MyCareer AI** | Resume parsing and retrieval-augmented career guidance. FastAPI and Next.js. | [Repository](https://github.com/habinrahman/MyCareer-AI) |
+| **Ollive Inference Platform** | Inference observability. Provider gateway, streaming ingestion, operational dashboards. | [Repository](https://github.com/habinrahman/Ollive-Inference-Platform) |
 
 ## Contribution activity
 
