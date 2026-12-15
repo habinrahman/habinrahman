@@ -6,22 +6,41 @@ I build production backend platforms — enrollment, outreach, verification — 
 
 [Portfolio](https://habin-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/habinrahman/) · [Email](mailto:habin936@gmail.com)
 
-<img src="./profile/focus-strip.svg" alt="In production: Hub, outreach, and certificates. Open source: CSV importer and RLS Inspector. In progress: LangGraph, MCP, and evaluation." width="100%"/>
+**Live** — [MicroDegree Hub](https://central.microdegree.work/) · [Placement outreach](https://outreach.microdegree.work/) · [Certificate verification](https://certificate.microdegree.in/)
+
+**Open source** — [AI CSV Importer](https://github.com/habinrahman/AI-CSV-IMPORTER) · [RLS Inspector](https://github.com/habinrahman/rls-inspector)
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/habinrahman/habinrahman/output/github-contribution-grid-snake.svg" alt="Contribution graph for the past year, drawn as a snake" width="100%"/>
+
+![GitHub Contributions](./profile/github-stats.svg)
+
+</div>
 
 ## In production
 
-| System | What it does | Link |
-|---|---|---|
-| **MicroDegree Hub** | Student operations and cohort orchestration, running live cohorts. Enrollment state machines, Zoom sessions, role-based access, audit log. | [Live](https://central.microdegree.work/) · Private code |
-| **Placement outreach** | Campaign sequencing for high-volume follow-up. Reply classification, auto-suppression, operator controls. | [Live](https://outreach.microdegree.work/) · Private code |
-| **Certificate verification** | Issuance and QR verification for full cohorts. | [Live](https://certificate.microdegree.in/) · Private code |
+### [MicroDegree Hub](https://central.microdegree.work/)
+
+Student operations and cohort orchestration, running live cohorts. Enrollment state machines, Zoom sessions, role-based access, audit log. The code is private.
+
+### [Placement outreach](https://outreach.microdegree.work/)
+
+Campaign sequencing for high-volume follow-up. Reply classification, auto-suppression, operator controls. The code is private.
+
+### [Certificate verification](https://certificate.microdegree.in/)
+
+Issuance and QR verification for full cohorts. The code is private.
 
 ## Open source
 
-| Project | What it does | Link |
-|---|---|---|
-| **AI CSV Importer** | Maps any lead export into a fixed CRM schema. 186 tests. Golden-set eval harness. Semantic mapping: values win over headers. | [Repository](https://github.com/habinrahman/AI-CSV-IMPORTER) |
-| **RLS Inspector** | Visual debugger for Supabase row-level security. Six rules, copy-paste SQL fixes, credentials never leave the browser. | [Repository](https://github.com/habinrahman/rls-inspector) |
+### [AI CSV Importer](https://github.com/habinrahman/AI-CSV-IMPORTER)
+
+Maps any lead export into a fixed CRM schema. 186 tests. Golden-set eval harness. Semantic mapping: values win over headers.
+
+### [RLS Inspector](https://github.com/habinrahman/rls-inspector)
+
+Visual debugger for Supabase row-level security. Six rules, copy-paste SQL fixes, credentials never leave the browser.
 
 ## Philosophy
 
@@ -35,19 +54,25 @@ Simplicity scales. Unnecessary complexity doesn't.
 
 ## Current focus
 
-| Status | Area |
-|---|---|
-| Production | LLM-integrated services, RAG, vector search, tool calling |
-| Actively learning | LangGraph, Model Context Protocol (MCP), multi-agent orchestration, AI evaluation |
+**Production** — LLM-integrated services, RAG, vector search, tool calling.
 
-I label these honestly on purpose — expertise claimed and expertise in progress are not the same thing.
+**Learning** — LangGraph, Model Context Protocol (MCP), multi-agent orchestration, AI evaluation.
+
+I label these honestly on purpose. Expertise claimed and expertise in progress are not the same thing.
 
 ## Tech stack
 
-| | | |
-|---|---|---|
-| **Languages** Python · TypeScript · Java · Elixir · SQL | **Frontend** Next.js · React · Tailwind CSS | **Backend** FastAPI · Phoenix · Spring Boot |
-| **Databases** PostgreSQL · Supabase · MySQL | **AI / LLM** OpenAI · Gemini · RAG · Vector search (pgvector) · LLM tool calling | **Cloud & infra** Docker · AWS · DigitalOcean · Kubernetes |
+**Languages** — Python, TypeScript, Java, Elixir, SQL
+
+**Frontend** — Next.js, React, Tailwind CSS
+
+**Backend** — FastAPI, Phoenix, Spring Boot
+
+**Data** — PostgreSQL, Supabase, MySQL
+
+**Models** — OpenAI, Gemini, RAG, pgvector, tool calling
+
+**Infra** — Docker, AWS, DigitalOcean, Kubernetes
 
 ## Architecture
 
@@ -114,21 +139,20 @@ flowchart LR
 
 ## More public work
 
-| Project | What it does | Link |
-|---|---|---|
-| **Foundry** | Hiring intelligence. Resume analysis, candidate evaluation, adaptive interviews. | [Repository](https://github.com/habinrahman/Foundry) |
-| **AI Job Application Tracker** | Gmail sync into structured application intelligence. Elixir, Phoenix, PostgreSQL. | [Repository](https://github.com/habinrahman/AI-Job-Application-Tracker) |
-| **MyCareer AI** | Resume parsing and retrieval-augmented career guidance. FastAPI and Next.js. | [Repository](https://github.com/habinrahman/MyCareer-AI) |
-| **Ollive Inference Platform** | Inference observability. Provider gateway, streaming ingestion, operational dashboards. | [Repository](https://github.com/habinrahman/Ollive-Inference-Platform) |
+### [Foundry](https://github.com/habinrahman/Foundry)
 
-## Contribution activity
+Hiring intelligence. Resume analysis, candidate evaluation, adaptive interviews.
 
-<div align="center">
+### [AI Job Application Tracker](https://github.com/habinrahman/AI-Job-Application-Tracker)
 
-<img src="https://raw.githubusercontent.com/habinrahman/habinrahman/output/github-contribution-grid-snake.svg" alt="Contribution snake" width="100%"/>
+Gmail sync into structured application intelligence. Elixir, Phoenix, PostgreSQL.
 
-![GitHub Contributions](./profile/github-stats.svg)
+### [MyCareer AI](https://github.com/habinrahman/MyCareer-AI)
 
-</div>
+Resume parsing and retrieval-augmented career guidance. FastAPI and Next.js.
+
+### [Ollive](https://github.com/habinrahman/Ollive-Inference-Platform)
+
+Inference observability. A provider gateway, streaming ingestion, operational dashboards.
 
 Open to roles at the intersection of backend engineering and agentic AI.
